@@ -7,7 +7,7 @@ I specialize in **Spring Boot**, **AWS**, **RESTful services**, and have strong 
 - ✨ Currently working at **PAYable**, Colombo, Sri Lanka
 - 🌱 Always learning to deepen my software engineering expertise & deliver high-quality solutions
 - 🤝 Collaborating with global teams to drive impactful fintech and payment solutions
-- 📚 Currently pursuing: **MSc. in Computer Science** at University of Colombo
+- 📚 Completed: Master of Computer Science (MCS) – University of Colombo.
 - 💬 Languages: **English (Fluent)** · **Sinhala (Native)**
 
 ---
